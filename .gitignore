@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environments and Secrets
+.env
+.env.*
+
+# Local Databases / Storage
+Qdrant_storage/
